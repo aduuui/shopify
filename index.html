@@ -1,0 +1,205 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Shopify Green Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <style>
+        :root {
+            --shopify-green: #008060;
+            --dark-green: #004c3f;
+            --light-bg: #f4f6f8;
+        }
+
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: white; }
+
+        /* Navbar Styling */
+        .navbar-brand { color: var(--shopify-green) !important; font-weight: 800; font-size: 1.5rem; }
+        .btn-outline-success { color: var(--shopify-green); border-color: var(--shopify-green); }
+        .btn-outline-success:hover { background-color: var(--shopify-green); border-color: var(--shopify-green); }
+
+        /* Carousel/Hero Styling */
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+            filter: brightness(70%);
+        }
+        .carousel-caption {
+            bottom: 20%;
+            text-align: left;
+        }
+
+        /* Product Cards */
+        .product-card {
+            border: 1px solid #e1e3e5;
+            transition: all 0.3s ease;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,128,96,0.1);
+            border-color: var(--shopify-green);
+        }
+
+        .btn-primary { background-color: var(--shopify-green); border: none; }
+        .btn-primary:hover { background-color: var(--dark-green); }
+
+        /* Section Heading */
+        .section-title {
+            position: relative;
+            margin-bottom: 40px;
+            font-weight: 700;
+        }
+        .section-title::after {
+            content: '';
+            width: 50px;
+            height: 3px;
+            background: var(--shopify-green);
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+        }
+
+        /* Footer Styling */
+        .footer-custom {
+            background-color: #1a1c1d;
+            color: white;
+            padding: 50px 0;
+            margin-top: 80px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Shopify</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search products...">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div id="heroCarousel" class="carousel slide animate__animated animate__fadeIn" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="New Collection">
+                <div class="carousel-caption">
+                    <h1 class="display-4 fw-bold">New Summer Collection</h1>
+                    <p class="lead">Up to 40% off on all items this week.</p>
+                    <a href="#products" class="btn btn-primary btn-lg">Shop Now</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Tech Gear">
+                <div class="carousel-caption">
+                    <h1 class="display-4 fw-bold">Quality Essentials</h1>
+                    <p class="lead">Built to last, designed to impress.</p>
+                    <a href="about.html" class="btn btn-light btn-lg">Our Story</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <main class="container my-5 py-5" id="products">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="row g-4">
+            <div class="col-md-3 animate__animated animate__fadeInUp">
+                <div class="card product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Product">
+                    <div class="card-body">
+                        <h5 class="card-title">Minimalist Watch</h5>
+                        <p class="text-success fw-bold">$120.00</p>
+                        <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 animate__animated animate__fadeInUp" style="animation-delay: 0.1s;">
+                <div class="card product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Product">
+                    <div class="card-body">
+                        <h5 class="card-title">Premium Headphones</h5>
+                        <p class="text-success fw-bold">$250.00</p>
+                        <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+                <div class="card product-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Product">
+                    <div class="card-body">
+                        <h5 class="card-title">Sport Sneakers</h5>
+                        <p class="text-success fw-bold">$85.00</p>
+                        <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 animate__animated animate__fadeInUp" style="animation-delay: 0.3s;">
+                <div class="card product-card">
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Product">
+                    <div class="card-body">
+                        <h5 class="card-title">Polaroid Camera</h5>
+                        <p class="text-success fw-bold">$110.00</p>
+                        <a href="#" class="btn btn-primary w-100">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-custom">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase fw-bold mb-4" style="color: var(--shopify-green)">Shopify Store</h5>
+                    <p>aadhaya vilpana — Bringing you the best products at the most affordable prices. Quality guaranteed.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase fw-bold mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase fw-bold mb-4">Newsletter</h5>
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Email Address">
+                        <button class="btn btn-primary">Join</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-white">
+            <p class="text-center mb-0 small">&copy; 2026 Shopify Store. Built for Excellence.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

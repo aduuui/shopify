@@ -1,0 +1,128 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Us | Shopify Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <style>
+        :root {
+            --shopify-green: #008060;
+            --dark-green: #004c3f;
+            --light-sage: #f4f6f5;
+        }
+
+        body { font-family: 'Inter', -apple-system, sans-serif; background-color: #fff; }
+         .navbar-brand { color: var(--shopify-green) !important; font-weight: 800; font-size: 1.5rem; }
+        .btn-outline-success { color: var(--shopify-green); border-color: var(--shopify-green); }
+        .btn-outline-success:hover { background-color: var(--shopify-green); border-color: var(--shopify-green); }
+
+        .hero-section {
+            background: linear-gradient(rgba(0, 76, 63, 0.85), rgba(0, 76, 63, 0.85)), 
+                        url('https://images.unsplash.com/photo-1556740734-7f9a2b7a0f4d?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+        }
+
+        .text-shopify { color: var(--shopify-green) !important; }
+        .bg-shopify { background-color: var(--shopify-green) !important; }
+
+        .card-custom {
+            border: 1px solid #e1e3e4;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .card-custom:hover {
+            border-color: var(--shopify-green);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,128,96,0.1);
+        }
+
+        .footer-custom {
+            background-color: #1a1c1d;
+            color: white;
+            padding: 50px 0;
+            margin-top: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Shopify</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search products...">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section animate__animated animate__fadeIn">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Built for Retail</h1>
+            <p class="lead">aadhaya vilpana — Empowering your shopping experience.</p>
+        </div>
+    </header>
+
+    <main class="container my-5 py-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 animate__animated animate__fadeInLeft">
+                <h2 class="text-shopify fw-bold">Our Green Mission</h2>
+                <p class="text-muted mt-3">We believe that shopping should be seamless, sustainable, and soulful. Our Shopify store was built to bring the best products directly to your doorstep with a focus on quality.</p>
+                <button class="btn bg-shopify text-white px-4 py-2 mt-2">Learn More</button>
+            </div>
+            <div class="col-md-6 animate__animated animate__fadeInRight text-center">
+                <img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-4 shadow" alt="Office">
+            </div>
+        </div>
+    </main>
+
+     <footer class="footer-custom">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase fw-bold mb-4" style="color: var(--shopify-green)">Shopify Store</h5>
+                    <p>aadhaya vilpana — Bringing you the best products at the most affordable prices. Quality guaranteed.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase fw-bold mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase fw-bold mb-4">Newsletter</h5>
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Email Address">
+                        <button class="btn btn-primary">Join</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-white">
+            <p class="text-center mb-0 small">&copy; 2026 Shopify Store. Built for Excellence.</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
